@@ -7,6 +7,7 @@
 * The administrative staff (usually the manager) should be able to visualise the manpower availability at any time up to one month earlier.
 * Hence, the system is expected to provide an interactive and visual way for the administrative staff to visualise manpower availabilities, job assignments, and allocate jobs.
 * Individual employee workload and availabilities should be able to be visualised at a glance.  
+
 ## Train Service Company
 * Work allocation is assigned weekly every Monday.
 * The workload allocation planning will start every Thursday of the week. 
@@ -22,3 +23,15 @@
 * The first train starts at 5.30 am, and the last train is at 9.30 pm.
 * By law, the engine driver can only operate the locomotive for a maximum of two hours at one time. Hence, the manager will need to consider this when allocating their work assignments. 
 
+## Client Requirements
+* The app should be Web-based in a language of your choosing
+* The manager should be able to visualise the staff workload immediately on the landing page
+* The manager should be able to allocate jobs to staff for one week at a time
+* The manager should be able to view up to three staff availability and any relevant information to make the job assignment easier on the job allocation page
+* When displaying the staff availability, the workload assigned, staff’s job preference, staff’s location at a particular date, and availabilities for the week should be shown
+* On the manager’s landing page, the top three staff with the lowest workload should be shown, and highlight all staff over 40 hours of jobs allocated
+* Staff should be able to view their weekly job assignments and overall workload for the month on their landing page
+* Staff can add and edit their availabilities up to 5 weeks ahead of time.
+* Staff can indicate their job preference for the week
+* Staff can reject jobs assigned to them, but they will be warned to discuss the jobs with their manager before proceeding with the rejection
+* The company’s IT administrators will oversee adding new staff and managers to the system
