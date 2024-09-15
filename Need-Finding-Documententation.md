@@ -35,3 +35,14 @@
 * Staff can indicate their job preference for the week
 * Staff can reject jobs assigned to them, but they will be warned to discuss the jobs with their manager before proceeding with the rejection
 * The company’s IT administrators will oversee adding new staff and managers to the system
+
+# Questions
+## Business goals
+> What is the primary goal of the system?  
+> Is it to increase efficiency of the manager in allocating work?  
+> Is it to increase efficiency of the employees in indicating availabilities and job preferences or both?  
+> What is the key metric to determine success?  
+> Fewer scheduling clashes?  
+> Time savings when assigning work as the manager?  
+> Employee satisfaction?  
+> How will you measure employee engagement and management efficiency  
