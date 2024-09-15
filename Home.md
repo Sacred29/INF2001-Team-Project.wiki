@@ -7,4 +7,4 @@ Welcome to the INF2001 Team P9-5's wiki!
 >> Tan Yong Chuen, Denny -   
 >> Toh Jun Kuan -   
 
-[Need Finding Documentation]
+[Need Finding Documentation](https://github.com/Sacred29/INF2001-Team-Project/wiki/Need-Finding-Documententation)
